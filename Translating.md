@@ -1,0 +1,1 @@
+You can help with translating the app into your language. More details soon.
